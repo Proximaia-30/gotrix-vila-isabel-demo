@@ -140,4 +140,4 @@ img.m{-webkit-mask-image:radial-gradient(ellipse 56% 54% at 50% 50%,#000 62%,tra
 }
 
 /* fix mobile clipping */
-.h-a .in{grid-template-columns:minmax(0,1fr)}.h-a .in>*{min-width:0}.h-a p.l,.h-a h1{overflow-wrap:break-word}.ctas{max-width:100
+.h-a .in{grid-template-columns:minmax(0,1fr)}.h-a .in>*{min-width:0}.h-a p.l,.h-a h1{overflow-wrap:break-word}.ctas{max-width:100%}
